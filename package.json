@@ -1,0 +1,10 @@
+{
+  "name": "cognito-social-login-tester",
+  "version": "1.0.0",
+  "description": "Local SPA test harness for Amazon Cognito Google/Facebook federation (Authorization Code + PKCE) and API Gateway GET /me",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
